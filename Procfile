@@ -1,0 +1,1 @@
+﻿worker: python meet_to_telegram.py
